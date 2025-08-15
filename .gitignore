@@ -1,5 +1,5 @@
 # arquivos que devem ser ignorados
-debug.log.txt
+log.txt
 
 # pastas que devem ser ignoradas
 /nova_pasta
