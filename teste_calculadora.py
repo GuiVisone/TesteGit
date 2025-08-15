@@ -2,4 +2,6 @@ import calculadora
 
 print(calculadora.somar(1, 2))
 
-ptint(calculadora.subtrair(6, 5))
+print(calculadora.subtrair(6, 5))
+
+print(calculadora.multiplicar(2, 4))
